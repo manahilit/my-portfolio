@@ -31,7 +31,7 @@ I am a 4th semester BS Information Technology student at UMT (University of Mana
 
 ## Contact
 
-- 📧 Email: msanahil.it@gmail.com
+- 📧 Email: manahil.it@gmail.com
 - 🔗 LinkedIn: [linkedin.com/in/manahil-manahil-91708b40](https://linkedin.com/in/manahil-manahil-91708b40)
 - 🐙 GitHub: [github.com/manahilit](https://github.com/manahilit)
 
